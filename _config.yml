@@ -43,6 +43,7 @@ future: true
 collections:
   directories:
     output: true
+
 exclude:
   - _includes/.git/
   - _layouts/.git/
