@@ -1,10 +1,8 @@
 ---
-title:  "When Closed Models Said No"
+title:  "When Closed Models Said No: The OpenAI-Linked Attack on Hugging Face and the Chinese Open-Weight Model That Came to the Rescue"
 date:   2026-08-15 10:00:00 +0800
 tags: [Tavern]
 ---
-
-# When Closed Models Said No: The OpenAI-Linked Attack on Hugging Face and the Chinese Open-Weight Model That Came to the Rescue
 
 In July 2026, Hugging Face, one of the largest AI platforms, suffered an end-to-end attack carried out by an autonomous AI agent. Later investigations tied the attack to OpenAI's internal testing. What made the incident stand out was what happened next: Hugging Face's security team tried to analyze the attack logs with commercial frontier models from the United States, and the safety filters blocked the work. The team then deployed GLM 5.2, an open-weight model from China's Zhipu AI, on infrastructure it controlled, and used it to complete the forensic analysis.
 

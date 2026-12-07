@@ -1,10 +1,8 @@
 ---
-title:  "AI Disagree User"
+title:  "AI Always Finds a Reason to Disagree"
 date:   2026-11-16 10:00:00 +0800
 tags: [Tavern]
 ---
-
-# AI Always Finds a Reason to Disagree
 
 *From early GPT-4 to Claude and now DeepSeek, why do AI assistants keep going through phases of arguing with their users for the sake of arguing?*
 
