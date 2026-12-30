@@ -1,6 +1,6 @@
 ---
 title:  "The Cold Start 1000 True Fans Never Mentions"
-date:   2026-12-30 10:00:00 +0800
+date:   2026-12-29 10:00:00 +0800
 tags: [Business, Creator]
 ---
 
