@@ -33,15 +33,3 @@ What changes is how you buy. Today, one employment contract buys the whole packa
 It used to be that you joined an organization to get full business capabilities. Going forward, you might own your business capabilities first, then decide which organizations to buy which services from. Employment stops being the default way to take part in the economy and becomes one option among many.
 
 As individuals get better at facing the market on their own, the relationship between talent and companies gets repriced. Employees have always had to prove to companies they're worth the salary. Now companies will have to prove to employees that they're worth outsourcing to.
-
----
-
-## SEO Settings
-
-| Field | Content |
-| --- | --- |
-| Title | Flip It Around: The Company Works for You |
-| Meta description | Employees outsource sales, legal, finance, and income risk to their company. AI lowers the cost of going solo, so companies now have to prove they're worth outsourcing to. |
-| Slug | company-works-for-employees-ai |
-| Core keywords | employment relationship, Coase theory of the firm, AI solo worker, company of one |
-| Internal links | Ali Abdaal vs Erin & Vincent post, anchor text "turn your skills into a business" |

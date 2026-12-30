@@ -53,15 +53,3 @@ But the people who actually make it to the hot start are often exactly these peo
 If you're in the "heard a lot, tried a few things, quit them all" stage right now, don't decide you've failed just yet.
 
 You might just still be in the cold start. It's supposed to be a long road. Take it slow, and don't break yourself along the way.
-
----
-
-## SEO Settings
-
-| Field | Content |
-| --- | --- |
-| Title | The Cold Start 1000 True Fans Never Mentions |
-| Meta description | 1000 True Fans covers the hot start after you begin publishing. The real cold start comes years earlier, and whether you survive it depends on work, health, and relationships. |
-| Slug | creator-cold-start-1000-true-fans |
-| Core keywords | creator cold start, 1000 true fans, side project, solo creator |
-| Internal links | "The Company Works for You" post, anchor text "solo businesses" |

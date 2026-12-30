@@ -61,15 +61,3 @@ So no, nobody stopped writing TypeScript or Python. The new normal looks more li
 - Also: Anthropic, Migrating our Messages API to Rust; The Register, Microsoft agentically ports Copilot runtime to Rust for $120K; Dataconomy on the 70% CPU cut
 
 Numbers are as reported in these posts and coverage. Some details, like dates and version numbers, differ a bit between sources.
-
----
-
-## SEO Settings
-
-| Field | Content |
-| --- | --- |
-| Title | Did Codex, Copilot, and Claude All Move to Rust? |
-| Meta description | Codex CLI and the Copilot runtime moved to Rust. Anthropic moved its Messages API and Bun to Rust, but Claude Code stayed TypeScript with AOT compilation. |
-| Slug | codex-copilot-claude-rust-migration |
-| Core keywords | Codex Rust, Copilot Rust rewrite, Claude Code Rust, Bun Rust, AI code migration |
-| Internal links | RSI post, anchor text "AI working its way down the stack" |

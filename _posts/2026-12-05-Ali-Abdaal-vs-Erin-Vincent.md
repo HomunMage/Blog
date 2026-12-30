@@ -74,15 +74,3 @@ If you want cash soon, are fine starting conversations, have expertise that pack
 - Further reading: *The Mom Test* (Rob Fitzpatrick), *Obviously Awesome* (April Dunford), *$100M Offers* (Alex Hormozi), *Company of One* (Paul Jarvis)
 
 Prices and dates are from the official pages as of December 2026, so double-check before enrolling. The engineer example and the math are my own illustrations, not course material.
-
----
-
-## SEO Settings
-
-| Field | Content |
-| --- | --- |
-| Title | Ali Abdaal vs Erin & Vincent: Monetization Courses Compared |
-| Meta description | Ali Abdaal's Launchpad vs Erin and Vincent's influence monetization courses: same playbook, different client engine. Price, refunds, and who fits which. |
-| Slug | ali-abdaal-vs-erin-vincent-monetization-course |
-| Core keywords | Ali Abdaal Launchpad Challenge, Lifestyle Business Launchpad review, monetization course comparison |
-| Internal links | Orca ADE post, anchor text "Claude Code auto-editing" |

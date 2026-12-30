@@ -108,15 +108,3 @@ I'd treat Orca as a handy launcher for two or three agents and nothing more. Tur
 - Claude Code security docs: https://docs.anthropic.com/en/docs/claude-code/security
 
 Issue reports are user reports, not reproduced findings, and some are fixed. Repo numbers come from different dates and change daily.
-
----
-
-## SEO Settings
-
-| Field | Content |
-| --- | --- |
-| Title | Orca ADE: Is Trust Really Infrastructure? |
-| Meta description | Orca ADE says trust in parallel AI agents is infrastructure. Its own repo shows lost work, hidden failures, and Yolo-mode defaults. |
-| Slug | orca-ade-trust-infrastructure |
-| Core keywords | Orca ADE, Orca ADE review, parallel AI coding agents, git worktree agents |
-| Internal links | RSI post, anchor text "recursive self-improvement" |
